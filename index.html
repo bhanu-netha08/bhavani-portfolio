@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavani Chandubatla | Frontend Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glowing shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <a href="#" class="logo">Bhavani.<span>Dev</span></a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content reveal">
+            <h3>Welcome to my world</h3>
+            <h1>Bhavani Chandubatla</h1>
+            <h3>I'm a <span class="multiple-text"></span><span class="cursor">|</span></h3>
+            <p>I am a passionate BTech student with interests in Frontend Development, UI/UX design, DSA, and Cybersecurity fundamentals. I enjoy building responsive and visually attractive web applications while continuously improving my coding and problem-solving skills through daily LeetCode practice.</p>
+            <div class="social-media">
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+                <a href="#"><i class='bx bx-code-alt'></i></a> <!-- LeetCode Icon placeholder -->
+                <a href="#"><i class='bx bx-envelope'></i></a>
+            </div>
+            <div class="btn-group">
+                <a href="#projects" class="btn">Explore Projects</a>
+                <a href="#contact" class="btn btn-outline">Let's Connect</a>
+            </div>
+        </div>
+        <div class="home-img reveal">
+            <div class="img-box">
+                <!-- Premium aesthetic placeholder image -->
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bhavani Chandubatla">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img reveal">
+            <div class="glass-card img-card">
+                 <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="About Bhavani">
+            </div>
+        </div>
+        <div class="about-content reveal">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Frontend Developer & Tech Enthusiast</h3>
+            <p>I am currently pursuing my BTech degree, focusing heavily on modern web development and algorithmic problem solving. My journey in tech involves designing stunning user interfaces, diving deep into Data Structures and Algorithms, and exploring the fascinating world of networking and cybersecurity. I believe in writing clean, scalable code and creating digital experiences that leave a lasting impression.</p>
+            <div class="edu-card glass-card premium-hover">
+                <i class='bx bxs-graduation'></i>
+                <div>
+                    <h4>Bachelor of Technology (BTech)</h4>
+                    <p>Current Student | Aspiring Software Engineer</p>
+                </div>
+            </div>
+            <a href="#" class="btn mt-4">Download Resume</a>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading reveal">Technical <span>Arsenal</span></h2>
+        <div class="skills-container">
+            <!-- Frontend -->
+            <div class="skills-column reveal">
+                <h3 class="title"><i class='bx bx-laptop'></i> Frontend</h3>
+                <div class="skills-box glass-card premium-hover">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML</span></div>
+                        <div class="progress-bar"><div class="progress html"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>CSS</span></div>
+                        <div class="progress-bar"><div class="progress css"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript (Learning)</span></div>
+                        <div class="progress-bar"><div class="progress js"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Responsive Web Design</span></div>
+                        <div class="progress-bar"><div class="progress rwd"></div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Programming Languages -->
+            <div class="skills-column reveal">
+                <h3 class="title"><i class='bx bx-code-curly'></i> Languages</h3>
+                <div class="skills-box glass-card premium-hover">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>C</span></div>
+                        <div class="progress-bar"><div class="progress c-lang"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Java</span></div>
+                        <div class="progress-bar"><div class="progress java"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Python</span></div>
+                        <div class="progress-bar"><div class="progress python"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Skills -->
+            <div class="skills-column reveal">
+                <h3 class="title"><i class='bx bx-brain'></i> Core & Networking</h3>
+                <div class="skills-box glass-card premium-hover">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Data Structures & Algorithms</span></div>
+                        <div class="progress-bar"><div class="progress dsa"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Git & GitHub</span></div>
+                        <div class="progress-bar"><div class="progress git"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>OSI Model & Networking</span></div>
+                        <div class="progress-bar"><div class="progress networking"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading reveal">Featured <span>Projects</span></h2>
+        <div class="portfolio-container reveal">
+            <!-- Project 1 -->
+            <div class="portfolio-box glass-card premium-hover">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="To-Do List">
+                    <div class="portfolio-layer">
+                        <h4>Bhanu’s To-Do List</h4>
+                        <p>Responsive productivity web app with an elegant task management UI.</p>
+                        <div class="project-links">
+                            <a href="#"><i class='bx bx-link-external'></i></a>
+                            <a href="#"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="portfolio-box glass-card premium-hover">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Humanity AI">
+                    <div class="portfolio-layer">
+                        <h4>Humanity.ai</h4>
+                        <p>A team-based collaborative project exploring modern AI interfaces and interactions.</p>
+                        <div class="project-links">
+                            <a href="#"><i class='bx bx-link-external'></i></a>
+                            <a href="#"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="portfolio-box glass-card premium-hover">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Music Player">
+                    <div class="portfolio-layer">
+                        <h4>Modern Music Player</h4>
+                        <p>Stylish frontend music player with smooth animations and responsive controls.</p>
+                        <div class="project-links">
+                            <a href="#"><i class='bx bx-link-external'></i></a>
+                            <a href="#"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="portfolio-box glass-card premium-hover">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Image Gallery">
+                    <div class="portfolio-layer">
+                        <h4>Responsive Gallery</h4>
+                        <p>Interactive masonry image gallery with immersive hover effects and transitions.</p>
+                        <div class="project-links">
+                            <a href="#"><i class='bx bx-link-external'></i></a>
+                            <a href="#"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Activities Section -->
+    <section class="experience services" id="experience">
+        <h2 class="heading reveal">Experience & <span>Activities</span></h2>
+        <div class="services-container">
+            <div class="service-box glass-card premium-hover reveal">
+                <i class='bx bx-rocket'></i>
+                <h3>Hackathons</h3>
+                <p>Participated in the prestigious NASA Hackathon and College Hackathons, building rapid prototypes and solving real-world challenges.</p>
+            </div>
+            <div class="service-box glass-card premium-hover reveal">
+                <i class='bx bx-group'></i>
+                <h3>Collaborative Projects</h3>
+                <p>Worked on Humanity.ai as part of a group project, gaining valuable experience in teamwork, version control, and agile development.</p>
+            </div>
+            <div class="service-box glass-card premium-hover reveal">
+                <i class='bx bx-brain'></i>
+                <h3>Daily LeetCode</h3>
+                <p>Consistently practicing Data Structures and Algorithms on LeetCode to sharpen problem-solving and analytical thinking skills.</p>
+            </div>
+            <div class="service-box glass-card premium-hover reveal">
+                <i class='bx bxs-book-reader'></i>
+                <h3>Continuous Learning</h3>
+                <p>Exploring Harvard online coursework to build a strong foundation in computer science principles and advanced networking basics.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates & Achievements Section -->
+    <section class="achievements" id="achievements">
+        <h2 class="heading reveal">Certificates & <span>Achievements</span></h2>
+        <div class="achievements-container">
+            <div class="achievement-card glass-card premium-hover reveal">
+                <div class="achievement-icon"><i class='bx bx-planet'></i></div>
+                <div class="achievement-info">
+                    <h4>NASA Hackathon</h4>
+                    <span>Participant</span>
+                    <p>Successfully participated and collaborated on building innovative solutions during the global NASA Space Apps Challenge.</p>
+                </div>
+            </div>
+            <div class="achievement-card glass-card premium-hover reveal">
+                <div class="achievement-icon"><i class='bx bx-trophy'></i></div>
+                <div class="achievement-info">
+                    <h4>College Hackathon</h4>
+                    <span>Participant</span>
+                    <p>Competed with peers to rapidly prototype applications, enhancing teamwork and working under tight deadlines.</p>
+                </div>
+            </div>
+            <div class="achievement-card glass-card premium-hover reveal">
+                <div class="achievement-icon"><i class='bx bx-cloud'></i></div>
+                <div class="achievement-info">
+                    <h4>DevOps Fundamentals</h4>
+                    <span>Webinar Attendee</span>
+                    <p>Gained foundational knowledge of modern DevOps practices, CI/CD pipelines, and cloud deployment workflows.</p>
+                </div>
+            </div>
+            <div class="achievement-card glass-card premium-hover reveal">
+                <div class="achievement-icon"><i class='bx bx-code-alt'></i></div>
+                <div class="achievement-info">
+                    <h4>Daily LeetCode Journey</h4>
+                    <span>Problem Solver</span>
+                    <p>Consistently solving algorithmic challenges to master Data Structures and refine analytical problem-solving skills.</p>
+                </div>
+            </div>
+            <div class="achievement-card glass-card premium-hover reveal">
+                <div class="achievement-icon"><i class='bx bx-devices'></i></div>
+                <div class="achievement-info">
+                    <h4>Frontend Mastery</h4>
+                    <span>Continuous Learner</span>
+                    <p>Dedicated to learning modern JavaScript, responsive design principles, and creating aesthetic UI architectures.</p>
+                </div>
+            </div>
+            <div class="achievement-card glass-card premium-hover reveal">
+                <div class="achievement-icon"><i class='bx bx-shield-quarter'></i></div>
+                <div class="achievement-info">
+                    <h4>Cybersecurity Basics</h4>
+                    <span>Foundational Knowledge</span>
+                    <p>Exploring networking concepts, the OSI model, and the fundamentals of securing digital infrastructure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="stats-container reveal">
+            <div class="stat-box glass-card premium-hover">
+                <i class='bx bx-rocket'></i>
+                <h3 class="counter" data-target="2">0</h3>
+                <p>Hackathons Attended</p>
+            </div>
+            <div class="stat-box glass-card premium-hover">
+                <i class='bx bx-folder-open'></i>
+                <h3 class="counter" data-target="5">0</h3>
+                <p>Projects Built</p>
+            </div>
+            <div class="stat-box glass-card premium-hover">
+                <i class='bx bx-code-alt'></i>
+                <h3 class="counter" data-target="50">0</h3><span class="plus-sign">+</span>
+                <p>LeetCode Solved</p>
+            </div>
+            <div class="stat-box glass-card premium-hover">
+                <i class='bx bx-chip'></i>
+                <h3 class="counter" data-target="8">0</h3><span class="plus-sign">+</span>
+                <p>Tech Skills</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading reveal">Get in <span>Touch</span></h2>
+        <div class="contact-container reveal">
+            <div class="contact-info glass-card premium-hover">
+                <h3>Let's Connect</h3>
+                <p>I am actively looking for internship opportunities and exciting tech collaborations. Feel free to reach out!</p>
+                <div class="contact-list">
+                    <li><i class='bx bx-envelope'></i> bhavanichandubatla@example.com</li>
+                    <li><i class='bx bx-phone'></i> +91 7386986724</li>
+                    <li><i class='bx bx-map'></i> Hyderabad, India</li>
+                </div>
+            </div>
+            <form action="#" class="glass-card premium-hover">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Mobile Number">
+                    <input type="text" placeholder="Subject" required>
+                </div>
+                <textarea name="" id="" cols="30" rows="8" placeholder="Your Message" required></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Bhavani Chandubatla | Designed with ❤️</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
